@@ -13,3 +13,10 @@
 Управление и добавление пользователей - Content -> Users
 
 Управление и добавление новостей - Content -> News
+
+Шаблоны писем - System -> Mail Templates
+
+Frontend:
+Управление уведомлениями - Profile -> Noifications
+
+Email уведомления осуществляются с помощью cron. (app/commands/NotificationsController.php)
